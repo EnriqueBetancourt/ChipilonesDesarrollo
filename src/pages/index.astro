@@ -1,0 +1,206 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="Inicio">
+  <div slot="hero">
+  <section class="w-full mt-2">
+
+    <!-- 🖥️ Banner ESCRITORIO (altura fija como antes) -->
+    <img
+      src="/img/banner.webp"
+      alt="Banner escritorio"
+      class="hidden md:block w-full h-130"
+    />
+
+    <!-- 📱 Banner MÓVIL (sin recortes, tamaño natural) -->
+    <img
+      src="/img/bannerMovil.webp"
+      alt="Banner móvil"
+      class="block md:hidden w-full h-auto object-contain"
+    />
+
+  </section>
+</div>
+
+
+
+  <!-- SEPARADOR ¿QUÉ OFRECEMOS? -->
+  <section
+    class="w-full py-6"
+    style="background-color: #0e1111; border-bottom: 5px solid #7b0000;"
+  >
+    <div class="max-w-6xl mx-auto text-center px-4">
+      <h2 class="text-3xl font-bold text-white tracking-wide">
+        ¿Qué ofrecemos?
+      </h2>
+      <div class="mx-auto mt-1 w-24 h-1 bg-red-700 rounded-full"></div>
+    </div>
+  </section>
+
+ <!-- SECCIÓN PRINCIPAL DE SERVICIOS -->
+<section class="w-full py-10 bg-gray-100">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 px-4">
+
+    <!-- ÓRDENES -->
+    <div class="bg-white shadow-md rounded-lg p-6 flex flex-col md:flex-row">
+      <div class="w-full md:w-1/2 aspect-[4/3] mb-4 md:mb-0">
+        <img
+          src="/img/ordenes.webp"
+          alt="Órdenes"
+          class="w-full h-full object-cover rounded-md"
+        />
+      </div>
+
+      <div class="w-full md:w-1/2 md:pl-4 flex flex-col justify-center">
+        <h3 class="text-xl font-semibold text-red-800 mb-2">Órdenes</h3>
+        <p class="text-gray-600 text-sm">
+          Disfruta de nuestras entradas icónicas para abrir el apetito: nachos
+          sonorenses con Top Sirloin, guacamole fresco, frijoles puercos estilo
+          tradicional y nuestras cebollitas pre-toleras con chiltepín.
+        </p>
+      </div>
+    </div>
+
+    <!-- TACOS -->
+    <div class="bg-white shadow-md rounded-lg p-6 flex flex-col md:flex-row">
+      <div class="w-full md:w-1/2 aspect-[4/3] mb-4 md:mb-0">
+        <img
+          src="/img/tacos.webp"
+          alt="Tacos"
+          class="w-full h-full object-cover rounded-md"
+        />
+      </div>
+
+      <div class="w-full md:w-1/2 md:pl-4 flex flex-col justify-center">
+        <h3 class="text-xl font-semibold text-red-800 mb-2">Tacos</h3>
+        <p class="text-gray-600 text-sm">
+          Tacos auténticos estilo Sonora elaborados con cortes premium traídos
+          desde el norte. Pídelos en tortilla de maíz o harina, con queso o sin queso.
+        </p>
+      </div>
+    </div>
+
+    <!-- POSTRE -->
+    <div class="bg-white shadow-md rounded-lg p-6 flex flex-col md:flex-row">
+      <div class="w-full md:w-1/2 aspect-[4/3] mb-4 md:mb-0">
+        <img
+          src="/img/postre.webp"
+          alt="Postre"
+          class="w-full h-full object-cover rounded-md"
+        />
+      </div>
+
+      <div class="w-full md:w-1/2 md:pl-4 flex flex-col justify-center">
+        <h3 class="text-xl font-semibold text-red-800 mb-2">Postre</h3>
+        <p class="text-gray-600 text-sm">
+          Un toque dulce para cerrar tu experiencia con el mejor sabor.
+          Pregunta por nuestras opciones del día.
+        </p>
+      </div>
+    </div>
+
+    <!-- ESPECIALIDADES -->
+    <div class="bg-white shadow-md rounded-lg p-6 flex flex-col md:flex-row">
+      <div class="w-full md:w-1/2 aspect-[4/3] mb-4 md:mb-0">
+        <img
+          src="/img/especialidad.webp"
+          alt="Especialidades"
+          class="w-full h-full object-cover rounded-md"
+        />
+      </div>
+
+      <div class="w-full md:w-1/2 md:pl-4 flex flex-col justify-center">
+        <h3 class="text-xl font-semibold text-red-800 mb-2">
+          Especialidades
+        </h3>
+        <p class="text-gray-600 text-sm">
+          Nuestras creaciones más representativas: El Chipilón, El Sonorense,
+          El Chinola y El Consentido. Platos únicos que combinan técnica,
+          tradición y el auténtico sabor sonorense.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BOTÓN -->
+  <div class="w-full flex justify-center mt-8">
+    <a
+      href="/menu"
+      class="bg-red-700 hover:bg-red-800 transition text-white font-semibold px-8 py-3 rounded-lg shadow-md"
+    >
+      Ver menú completo
+    </a>
+  </div>
+</section>
+
+
+  <!-- SEPARADOR NOSOTROS -->
+  <section
+    id="nosotros"
+    class="w-full py-3"
+    style="background-color: #0e1111; border-bottom: 5px solid #7b0000;"
+  >
+    <div class="max-w-6xl mx-auto text-center px-4">
+      <h2 class="text-3xl font-bold text-white tracking-wide">Nosotros</h2>
+      <div class="mx-auto mt-1 w-24 h-1 bg-red-700 rounded-full"></div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN NOSOTROS + MAPA -->
+  <section class="w-full py-8 bg-white">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 px-4">
+
+      <!-- QUIÉNES SOMOS -->
+      <div class="bg-white shadow-md rounded-lg p-8 flex flex-col items-center text-center">
+        <img src="/img/logo.webp" alt="Logo" class="w-40 mb-4" />
+
+        <h3 class="text-2xl font-semibold text-red-800 mb-3">
+          ¿Quiénes somos?
+        </h3>
+
+        <p class="text-gray-700 leading-relaxed">
+          Somos una taquilovería premium inspirada en la tradición sonorense,
+          dedicada a ofrecer tacos de carne asada con el auténtico sabor del
+          norte de México.
+          <br /><br />
+          Nuestra misión es brindar una experiencia gastronómica auténtica y memorable,
+          con altos estándares de calidad, servicio e higiene. Buscamos consolidarnos
+          como la franquicia líder de tacos de carne asada estilo Sonora en México,
+          manteniendo una identidad sólida y procesos estandarizados que aseguren
+          la misma excelencia en cada ubicación.
+        </p>
+      </div>
+
+      <!-- MAPA CORREGIDO SIN API KEY -->
+      <div class="bg-white shadow-md rounded-lg overflow-hidden pb-6">
+        <h3 class="text-2xl font-semibold text-red-800 mb-3 text-center mt-4">
+          Ubicación
+        </h3>
+
+        <!-- MAPA BLOQUEADO -->
+        <div class="relative w-full min-h-[330px] px-4">
+          <iframe
+            class="w-full h-[330px] rounded-md pointer-events-none shadow"
+            src="https://www.google.com/maps?q=22.11025,-101.014111&hl=es&z=16&output=embed"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+
+        <!-- BOTÓN -->
+        <div class="text-center mt-5">
+          <a
+            href="https://www.google.com/maps?q=22.11025,-101.014111"
+            target="_blank"
+            class="bg-red-700 hover:bg-red-800 text-white font-semibold px-6 py-2 rounded-lg shadow-md transition"
+          >
+            Ver en Google Maps
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</Layout>

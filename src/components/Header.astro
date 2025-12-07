@@ -1,0 +1,91 @@
+---
+---
+<header class="relative z-50 shadow" style="background-color: #0e1111; border-bottom: 10px solid #7b0000;">
+
+  <!-- NAV -->
+  <nav class="max-w-6xl mx-auto flex items-center justify-between p-4">
+
+    <!-- LINKS IZQUIERDA -->
+    <ul class="hidden md:flex gap-6 text-lg font-medium text-white">
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/menu">Menú</a></li>
+      <li><a href="/#nosotros">Nosotros</a></li>
+    </ul>
+
+    <!-- LOGO CENTRADO -->
+    <div 
+      class="absolute left-1/2 -translate-x-1/2 
+             top-4        <!-- MOBILE: logo más abajo -->
+             md:-top-1    <!-- DESKTOP: logo normal -->
+             z-40"
+    >
+      <img 
+        src="/img/logo.png" 
+        alt="Logo" 
+        class="h-24 md:h-32 drop-shadow-lg"
+      />
+    </div>
+
+    <!-- ICONOS DERECHA -->
+    <ul class="hidden md:flex gap-6 text-2xl text-white">
+      <li>
+        <a href="https://www.facebook.com/taqueriachipilones" target="_blank" class="hover:text-red-600">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/chipilones2025/" target="_blank" class="hover:text-red-600">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </li>
+    </ul>
+
+    <!-- MENÚ HAMBURGUESA (MÓVIL) -->
+    <button id="menu-btn" class="md:hidden text-4xl z-50 text-white relative">
+      ☰
+    </button>
+
+  </nav>
+
+  <!-- MENÚ MÓVIL -->
+  <div 
+    id="mobile-menu"
+    class="md:hidden hidden flex flex-col bg-[#0e1111] text-white shadow-lg absolute top-[90px] left-0 w-full z-40"
+  >
+    <nav class="flex flex-col text-lg font-medium">
+
+      <a href="/" class="py-4 px-6 border-b border-gray-700 hover:bg-red-700 transition">
+        Inicio
+      </a>
+
+      <a href="/menu" class="py-4 px-6 border-b border-gray-700 hover:bg-red-700 transition">
+        Menú
+      </a>
+
+      <a href="/#nosotros" class="py-4 px-6 border-b border-gray-700 hover:bg-red-700 transition">
+        Nosotros
+      </a>
+
+    </nav>
+
+    <!-- ICONOS EN MOBILE -->
+    <div class="flex gap-6 text-3xl text-red-600 py-4 px-6">
+      <a href="https://facebook.com" target="_blank" class="hover:text-white transition">
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+      <a href="https://instagram.com" target="_blank" class="hover:text-white transition">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById("menu-btn");
+    const menu = document.getElementById("mobile-menu");
+
+    btn.addEventListener("click", () => {
+      menu.classList.toggle("hidden");
+    });
+  </script>
+
+</header>
